@@ -55,4 +55,5 @@ jobs:
             --auth-mode login
 
       - name: Show live site URL
-        run: echo "Live site URL: ${{ steps.infra.outputs.WEB_URL }}"
+        run: |
+          echo "Live site URL: ${{ steps.infra.outputs.WEB_URL }}"
