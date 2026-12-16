@@ -1,0 +1,20 @@
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+publishsettings*
+
+# Azure / Bicep / Terraform local artifacts
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+*.tfplan
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
